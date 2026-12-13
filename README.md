@@ -12,3 +12,5 @@ Live site: https://iris-cheng-lab.github.io/
 
 - Red Wine Basics
 - Kinship Title Calculator
+
+© Iris Cheng. All rights reserved. Please ask before reusing content or code.
