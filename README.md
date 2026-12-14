@@ -7,6 +7,7 @@ Live site: https://iris-cheng-lab.github.io/
 ## Published tools
 
 - Periodic Table Teaching Site — https://iris-cheng-lab.github.io/learning-lab/periodic-table/
+- Blocky Maths Island — https://iris-cheng-lab.github.io/learning-lab/blocky-maths-island/
 
 ## Coming soon
 
